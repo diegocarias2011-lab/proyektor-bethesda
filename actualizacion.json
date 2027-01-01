@@ -1,8 +1,8 @@
 {
- "numero": 2,
- "version": "2027.01.01-2",
- "fecha": "2027-01-01T07:56:16.139Z",
- "notas": "Las actualizaciones ya no necesitan llave.",
+ "numero": 3,
+ "version": "2027.01.01-3",
+ "fecha": "2027-01-01T07:58:47.646Z",
+ "notas": "Actualización de prueba (no cambia nada de Proyektor).",
  "archivos": {
   "Abrir Proyektor (Mac).command": {
    "sha": "5f85c1ff5bd49ea13cebdbb933ba7bcb6c2adc0111b040822222d95d4b837278",
@@ -595,6 +595,10 @@
   "herramientas/instalar.ps1": {
    "sha": "72f2a9d9ff116a1b9b68e8405dd8190a59316c4ea89265a48501094fc51fc282",
    "tam": 4509
+  },
+  "herramientas/prueba-actualizacion.txt": {
+   "sha": "6ba6e7475e0ff899facad2b285541c71293519873e335232382595f19147629b",
+   "tam": 84
   },
   "herramientas/servidor.ps1": {
    "sha": "d0bc11723710742b55fbdfd804e46687aa64f42aec2c98fc5b93871bcdadcab4",
