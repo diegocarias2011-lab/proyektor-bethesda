@@ -469,13 +469,8 @@ function actRevisar() {
     if (r.estado === 'hay') {
       var despues = null; try { despues = sessionStorage.getItem('act-despues'); } catch (e) {}
       if (despues !== r.version) actMostrarHay(r);
-    } else if (r.estado === 'llave-mala') {
-      var ya = null; try { ya = sessionStorage.getItem('act-llave'); } catch (e) {}
-      if (ya) return; try { sessionStorage.setItem('act-llave', '1'); } catch (e) {}
-      var b = actBarra('<span style="font-size:24px">⚠️</span><div style="flex:1"><b>No se pudieron revisar las actualizaciones.</b><div>' + actTexto(r.detalle) + '</div><div style="opacity:.75;font-size:12.5px">Abre "Instalar Proyektor" y pega una llave nueva. Proyektor sigue funcionando normal.</div></div><button id="actNo" class="act-no">Cerrar</button>');
-      b.querySelector('#actNo').onclick = actCerrar;
     }
-    // sin internet, sin llave o al día: no se muestra nada
+    // sin internet, sin acceso o al día: no se muestra nada (Proyektor sigue normal)
   }, function () {});
 }
 setTimeout(actRevisar, 6000);

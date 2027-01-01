@@ -1,8 +1,8 @@
 {
- "numero": 1,
- "version": "2027.01.01-1",
- "fecha": "2027-01-01T07:41:50.557Z",
- "notas": "Primera versión con actualizaciones automáticas.",
+ "numero": 2,
+ "version": "2027.01.01-2",
+ "fecha": "2027-01-01T07:56:16.139Z",
+ "notas": "Las actualizaciones ya no necesitan llave.",
  "archivos": {
   "Abrir Proyektor (Mac).command": {
    "sha": "5f85c1ff5bd49ea13cebdbb933ba7bcb6c2adc0111b040822222d95d4b837278",
@@ -17,8 +17,8 @@
    "tam": 311
   },
   "LEEME.md": {
-   "sha": "987b54ed376a79044d9a96fdd94edcd524090464f29dbe92c51bf996a8987a3b",
-   "tam": 9196
+   "sha": "6da3e960c92b9e35fbaf16d4e0189c92c9255a0cf72aa15c423de56f168f3dec",
+   "tam": 8471
   },
   "README.md": {
    "sha": "338d40280ac613334519be87c9afa0324617801c19ba00519c4636c89fc53914",
@@ -581,8 +581,8 @@
    "tam": 1010
   },
   "herramientas/actualizar.ps1": {
-   "sha": "b51503205b069b5eeddfd620736eff9b91526f02220a7eb6a9449f2bdb05318e",
-   "tam": 11485
+   "sha": "4cda818c3c1c07f6d96ac335186770f2789d2b660dac67866c3aee33db3bfa7e",
+   "tam": 11621
   },
   "herramientas/aviso.ps1": {
    "sha": "c293fdf6c1234ceda59461a4552024136dd682739c50384c0f392ca805e07e25",
@@ -593,8 +593,8 @@
    "tam": 2397
   },
   "herramientas/instalar.ps1": {
-   "sha": "f57f90f379fa4681a7ccc90a49ac99315d85cd3882e4a60a0c73768f032deb99",
-   "tam": 4403
+   "sha": "72f2a9d9ff116a1b9b68e8405dd8190a59316c4ea89265a48501094fc51fc282",
+   "tam": 4509
   },
   "herramientas/servidor.ps1": {
    "sha": "d0bc11723710742b55fbdfd804e46687aa64f42aec2c98fc5b93871bcdadcab4",
@@ -605,8 +605,8 @@
    "tam": 27348
   },
   "local-despues.js": {
-   "sha": "742456ed4d06f2536fafc97b396026ea17b0afaa1e8f27eb25c15cc365ef8a74",
-   "tam": 25081
+   "sha": "cc39dd0554fe357c1de63d81270bd98858386a53069e2c24c64fa31e24782e5e",
+   "tam": 24475
   },
   "local.js": {
    "sha": "de8b3fb481e374ae7809c4224c367c174a2f8f18a76a792367fad5f3dea01f33",

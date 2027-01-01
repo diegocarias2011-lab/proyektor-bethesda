@@ -1,13 +1,12 @@
 # Instala Proyektor como aplicacion en esta computadora (se hace una sola vez):
-#  - guarda la llave para recibir actualizaciones
 #  - crea el icono "Proyektor Bethesda" en el escritorio y en el menu Inicio
+#  - revisa que las actualizaciones funcionen (no necesita ninguna llave)
 # Lo ejecuta "Instalar Proyektor.bat".
 $ErrorActionPreference = 'Stop'
 $aqui = Split-Path -Parent $MyInvocation.MyCommand.Path
 $raiz = [IO.Path]::GetFullPath((Split-Path -Parent $aqui))
 $datos = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'ProyektorBethesda'
 if (-not (Test-Path -LiteralPath $datos)) { New-Item -ItemType Directory -Path $datos -Force | Out-Null }
-$archivoLlave = Join-Path $datos 'llave.txt'
 
 function Linea { Write-Host '  ------------------------------------------------------------' -ForegroundColor DarkYellow }
 Clear-Host
@@ -24,43 +23,11 @@ Write-Host ''
 # (y pide permiso cada vez). Se desbloquean los de Proyektor.
 try { Get-ChildItem -LiteralPath $raiz -Recurse -File | Unblock-File -ErrorAction SilentlyContinue } catch { }
 
-# ---- 1) Llave de actualizaciones ----
-Write-Host '   PASO 1 de 2: llave de actualizaciones' -ForegroundColor Cyan
-Write-Host ''
-$tiene = Test-Path -LiteralPath $archivoLlave
-if ($tiene) {
-  Write-Host '   Ya hay una llave guardada en esta computadora.'
-  Write-Host '   Presiona Enter para dejarla, o pega una llave nueva.'
-} else {
-  Write-Host '   Pega la llave de GitHub (clic derecho = pegar) y presiona Enter.'
-  Write-Host '   Si todavia no la tienes, solo presiona Enter: Proyektor funciona'
-  Write-Host '   igual, solo que sin avisos de actualizacion (la puedes poner despues'
-  Write-Host '   volviendo a abrir "Instalar Proyektor").'
-}
-Write-Host ''
-while ($true) {
-  $llave = (Read-Host '   Llave').Trim()
-  if (-not $llave) { break }
-  Write-Host '   Probando la llave...' -ForegroundColor DarkGray
-  $salida = & (Join-Path $aqui 'actualizar.ps1') -Accion Revisar -Llave $llave | Select-Object -Last 1
-  $r = $null; try { $r = $salida | ConvertFrom-Json } catch { }
-  if ($r -and ($r.estado -eq 'hay' -or $r.estado -eq 'al-dia')) {
-    [IO.File]::WriteAllText($archivoLlave, $llave)
-    Write-Host '   Llave correcta. Proyektor te avisara cuando haya una actualizacion.' -ForegroundColor Green
-    break
-  }
-  if ($r -and $r.estado -eq 'sin-internet') {
-    [IO.File]::WriteAllText($archivoLlave, $llave)
-    Write-Host '   No hay internet ahora para probarla. Se guardo; se probara cuando haya internet.' -ForegroundColor Yellow
-    break
-  }
-  Write-Host '   Esa llave no funciono. Revisa que la copiaste completa (empieza con github_pat_).' -ForegroundColor Red
-  Write-Host '   Intenta de nuevo, o presiona Enter para seguir sin llave.'
-}
-Write-Host ''
+# Ya no se usa llave: si quedo una de antes, se borra.
+try { Remove-Item -LiteralPath (Join-Path $datos 'llave.txt') -Force -ErrorAction SilentlyContinue } catch { }
 
-# ---- 2) Iconos ----
-Write-Host '   PASO 2 de 2: icono de Proyektor' -ForegroundColor Cyan
+# ---- 1) Iconos ----
+Write-Host '   PASO 1 de 2: icono de Proyektor' -ForegroundColor Cyan
 $shell = New-Object -ComObject WScript.Shell
 $icono = Join-Path $raiz 'assets\proyektor.ico'
 $vbs = Join-Path $aqui 'abrir-app.vbs'
@@ -79,6 +46,30 @@ foreach ($lugar in $lugares) {
   $acceso.Save()
 }
 Write-Host '   Listo: "Proyektor Bethesda" esta en el escritorio y en el menu Inicio.' -ForegroundColor Green
+Write-Host ''
+
+# ---- 2) Actualizaciones (sin llave) ----
+Write-Host '   PASO 2 de 2: actualizaciones' -ForegroundColor Cyan
+Write-Host '   Revisando la conexion con las actualizaciones...' -ForegroundColor DarkGray
+$salida = $null
+try { $salida = & (Join-Path $aqui 'actualizar.ps1') -Accion Revisar 2>&1 | Out-String } catch { $salida = $_.Exception.Message }
+$json = ($salida -split "`r?`n" | Where-Object { $_.Trim().StartsWith('{') } | Select-Object -Last 1)
+$r = $null; try { $r = $json | ConvertFrom-Json } catch { }
+if ($r -and ($r.estado -eq 'al-dia' -or $r.estado -eq 'hay')) {
+  Write-Host '   Funciona. Proyektor te avisara cuando haya una actualizacion.' -ForegroundColor Green
+  if ($r.estado -eq 'hay') { Write-Host '   (Ya hay una version nueva: al abrir Proyektor toca "Actualizar".)' -ForegroundColor Yellow }
+} elseif ($r -and $r.estado -eq 'sin-internet') {
+  Write-Host '   No hay internet ahora. No pasa nada: revisara cuando haya internet.' -ForegroundColor Yellow
+} elseif ($r -and $r.estado -eq 'sin-acceso') {
+  Write-Host '   No se encontro Proyektor en GitHub: el espacio proyektor-bethesda' -ForegroundColor Red
+  Write-Host '   tiene que estar en PUBLICO. Cuando lo cambies, las actualizaciones'
+  Write-Host '   funcionan solas (no hace falta volver a instalar).'
+} else {
+  $detalle = if ($r -and $r.detalle) { [string]$r.detalle } else { ([string]$salida).Trim() }
+  if ($detalle.Length -gt 300) { $detalle = $detalle.Substring(0, 300) }
+  Write-Host ('   No se pudo revisar ahora: ' + $detalle) -ForegroundColor Yellow
+  Write-Host '   Proyektor funciona igual; volvera a revisar la proxima vez.'
+}
 Write-Host ''
 Linea
 Write-Host '   PROYEKTOR QUEDO INSTALADO' -ForegroundColor Yellow

@@ -1,5 +1,5 @@
 # Actualizaciones de Proyektor.
-# Revisa en GitHub (espacio privado diegocarias2011-lab/proyektor-bethesda) si hay
+# Revisa en GitHub (diegocarias2011-lab/proyektor-bethesda, publico, sin llave) si hay
 # una version nueva y la instala. NUNCA toca la carpeta "fondos" (tus fotos de
 # Favoritos), ni fondos.js, ni los datos guardados en el navegador (notas,
 # historial, fotos subidas al carrusel).
@@ -10,8 +10,7 @@
 #
 # Lo usa el servidor local (servidor.ps1); no hace falta ejecutarlo a mano.
 param(
-  [ValidateSet('Revisar', 'Aplicar', 'Avisar')][string]$Accion = 'Revisar',
-  [string]$Llave = ''
+  [ValidateSet('Revisar', 'Aplicar', 'Avisar')][string]$Accion = 'Revisar'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -20,10 +19,12 @@ $raiz = [IO.Path]::GetFullPath((Split-Path -Parent $aqui))
 
 $REPO = 'diegocarias2011-lab/proyektor-bethesda'
 $RAMA = 'main'
-$fuente = "https://api.github.com/repos/$REPO/contents/"
-if ($env:PROYEKTOR_FUENTE) { $fuente = $env:PROYEKTOR_FUENTE }     # solo para pruebas
+$API = "https://api.github.com/repos/$REPO/"
+$RAW = "https://raw.githubusercontent.com/$REPO/"
+if ($env:PROYEKTOR_API) { $API = $env:PROYEKTOR_API }              # solo para pruebas
+if ($env:PROYEKTOR_RAW) { $RAW = $env:PROYEKTOR_RAW }
 
-# Datos de la actualizacion (llave, copias de respaldo): fuera de la carpeta de Proyektor.
+# Datos de la actualizacion (copias de respaldo): fuera de la carpeta de Proyektor.
 $datos = Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'ProyektorBethesda'
 if ($env:PROYEKTOR_DATOS) { $datos = $env:PROYEKTOR_DATOS }        # solo para pruebas
 if (-not (Test-Path -LiteralPath $datos)) { New-Item -ItemType Directory -Path $datos -Force | Out-Null }
@@ -35,10 +36,6 @@ function Salir($obj) {
 
 try { [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12 } catch { }
 
-if (-not $Llave) {
-  $archivoLlave = Join-Path $datos 'llave.txt'
-  if (Test-Path -LiteralPath $archivoLlave) { $Llave = ([IO.File]::ReadAllText($archivoLlave)).Trim() }
-}
 
 # Carpetas y archivos que son del usuario: la actualizacion nunca los cambia.
 function Protegido([string]$ruta) {
@@ -55,23 +52,25 @@ function RutaLocal([string]$ruta) {
   return $completa
 }
 
-function Bajar([string]$ruta) {
-  $partes = $ruta.Split('/') | ForEach-Object { [Uri]::EscapeDataString($_) }
-  $url = $fuente + ($partes -join '/') + '?ref=' + $RAMA
+function Pedir([string]$url, [string]$tipo) {
   $req = [Net.HttpWebRequest]::Create($url)
   $req.Method = 'GET'
   $req.Timeout = 30000
   $req.ReadWriteTimeout = 60000
   $req.UserAgent = 'ProyektorBethesda'
-  $req.Accept = 'application/vnd.github.raw'
-  $req.Headers.Add('Authorization', 'Bearer ' + $Llave)
-  $req.Headers.Add('X-GitHub-Api-Version', '2022-11-28')
+  if ($tipo) { $req.Accept = $tipo }
   $resp = $req.GetResponse()
   try {
     $ms = New-Object IO.MemoryStream
     $resp.GetResponseStream().CopyTo($ms)
     return , $ms.ToArray()
   } finally { $resp.Close() }
+}
+# Los archivos se bajan de la version exacta ($commit): nunca se mezclan dos versiones.
+$commit = ''
+function Bajar([string]$ruta) {
+  $partes = $ruta.Split('/') | ForEach-Object { [Uri]::EscapeDataString($_) }
+  return , (Pedir ($RAW + $commit + '/' + ($partes -join '/')) '')
 }
 
 function Sha([byte[]]$bytes) {
@@ -104,10 +103,10 @@ if (Test-Path -LiteralPath $rutaManifiesto) {
 $numeroLocal = 0; $versionLocal = ''
 if ($local) { $numeroLocal = [int]$local.numero; $versionLocal = [string]$local.version }
 
-if (-not $Llave) { Salir @{ estado = 'sin-llave'; actual = $versionLocal } }
-
 # ---- Version en GitHub ----
 try {
+  $commit = ((New-Object Text.UTF8Encoding $false).GetString((Pedir ($API + 'commits/' + $RAMA) 'application/vnd.github.sha'))).Trim()
+  if ($commit -notmatch '^[0-9a-f]{40}$') { throw 'Respuesta inesperada de GitHub.' }
   $bytesRemoto = Bajar 'actualizacion.json'
   $remoto = LeerManifiesto $bytesRemoto
 } catch {
@@ -117,8 +116,8 @@ try {
   if (-not $ex) { Salir @{ estado = 'error'; detalle = $_.Exception.Message; actual = $versionLocal } }
   $codigo = 0
   if ($ex.Response) { $codigo = [int]$ex.Response.StatusCode }
-  if ($codigo -eq 401) { Salir @{ estado = 'llave-mala'; detalle = 'La llave no es valida o ya vencio.'; actual = $versionLocal } }
-  if ($codigo -eq 403 -or $codigo -eq 404) { Salir @{ estado = 'llave-mala'; detalle = 'La llave no tiene permiso para leer Proyektor.'; actual = $versionLocal } }
+  if ($codigo -eq 401 -or $codigo -eq 404) { Salir @{ estado = 'sin-acceso'; codigo = $codigo; detalle = 'No se encontro Proyektor en GitHub (el espacio debe ser publico).'; actual = $versionLocal } }
+  if ($codigo -eq 403 -or $codigo -eq 429) { Salir @{ estado = 'sin-internet'; codigo = $codigo; actual = $versionLocal } }   # GitHub pide esperar un rato
   Salir @{ estado = 'sin-internet'; actual = $versionLocal }
 }
 

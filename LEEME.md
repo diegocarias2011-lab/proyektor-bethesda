@@ -8,8 +8,9 @@ Se hace **una sola vez** en la computadora de la iglesia:
 
 1. Descomprime el ZIP (clic derecho → "Extraer todo"). Si ya tenías Proyektor,
    descomprímelo **encima** de la carpeta anterior: tus fotos de `fondos/Favoritos` se quedan.
-2. Doble clic en **`Instalar Proyektor.bat`**. Te pide la **llave de actualizaciones**
-   (ver abajo) y crea el icono **"Proyektor Bethesda"** en el escritorio y en el menú Inicio.
+2. Doble clic en **`Instalar Proyektor.bat`**. Crea el icono **"Proyektor Bethesda"** en el
+   escritorio y en el menú Inicio, y revisa que las actualizaciones funcionen. **No pide
+   ninguna llave ni contraseña.**
 3. Desde ahí abre Proyektor **siempre con ese icono**. Se abre en su propia ventana, como
    un programa, sin barra de direcciones y sin ventana negra. **Funciona sin internet.**
 
@@ -28,25 +29,11 @@ Tocas **Actualizar** y listo:
 
 Sin internet no pasa nada: Proyektor abre normal y revisa la próxima vez que haya internet.
 
-### Cómo crear la llave de actualizaciones (una vez)
+### De dónde vienen las actualizaciones
 
-Las actualizaciones están en un espacio **privado** de GitHub
-(`diegocarias2011-lab/proyektor-bethesda`). La llave deja que esta computadora las
-descargue; **solo puede leer** ese espacio, no puede cambiar ni borrar nada.
-
-1. Entra a **github.com** con tu cuenta.
-2. Toca tu foto (arriba a la derecha) → **Settings**.
-3. Abajo a la izquierda: **Developer settings** → **Personal access tokens** →
-   **Fine-grained tokens** → **Generate new token**.
-4. **Token name:** `Proyektor laptop iglesia`. **Expiration:** la más larga que te deje
-   (o *No expiration* si aparece).
-5. **Repository access:** *Only select repositories* → elige **proyektor-bethesda**.
-6. **Permissions** → *Repository permissions* → **Contents: Read-only**.
-7. **Generate token** y **copia** la llave (empieza con `github_pat_`). Pégala cuando
-   `Instalar Proyektor.bat` te la pida.
-
-Si la llave vence, Proyektor te avisa: crea otra igual y vuelve a abrir
-`Instalar Proyektor.bat` para pegarla.
+De GitHub, del espacio **`diegocarias2011-lab/proyektor-bethesda`**, que está en
+**público** para que la computadora de la iglesia las baje sin llave. Los archivos se bajan
+de la versión exacta y se revisa cada uno antes de instalarlo.
 
 ## Cómo abrirla (sin instalar)
 
