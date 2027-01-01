@@ -1183,7 +1183,7 @@ if (vista.$data.fon == '' && vista.$data.fondodisplay !='none')
 	{
 		$(win.fondo).fadeOut(300);
 		$.getJSON ('?imagenes=i', function (data ) { 
-			loadImage(PBASE + encodeURI(data.i));
+			loadImage(PBASE + data.i); // data.i ya viene codificada (local.js rutaFondo)
 			$(win.fondo).fadeIn(1500);
 		})
 	}
@@ -1214,7 +1214,7 @@ else
 			})
 			}
 
-			else{vista.$data.video = PBASE + encodeURI(data.i); $(win.video).fadeIn(1500);}
+			else{vista.$data.video = PBASE + data.i; $(win.video).fadeIn(1500);} // ya codificada
 		})
 	}
 

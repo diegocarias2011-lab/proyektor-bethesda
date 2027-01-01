@@ -1,8 +1,8 @@
 {
- "numero": 3,
- "version": "2027.01.01-3",
- "fecha": "2027-01-01T07:58:47.646Z",
- "notas": "Actualización de prueba (no cambia nada de Proyektor).",
+ "numero": 4,
+ "version": "2027.01.01-4",
+ "fecha": "2027-01-01T09:48:44.088Z",
+ "notas": "Arreglo: un video con espacios en el nombre dentro de Favoritos ya se ve bien como fondo.",
  "archivos": {
   "Abrir Proyektor (Mac).command": {
    "sha": "5f85c1ff5bd49ea13cebdbb933ba7bcb6c2adc0111b040822222d95d4b837278",
@@ -137,8 +137,8 @@
    "tam": 118613
   },
   "assets/motor.js": {
-   "sha": "08b62938df60d09306343ba0eab632963f795b98e9e3c4cb321b400b0dbc090e",
-   "tam": 119549
+   "sha": "a7399d135e5d9bb4aa18ece9cfe98346187768bc062a0118c526f0474e85514e",
+   "tam": 119595
   },
   "assets/notas.png": {
    "sha": "a5f3aea2b8864794327a51b87a88dddc202fa27019502758bc3fcd3e2b7ee1cb",
@@ -595,10 +595,6 @@
   "herramientas/instalar.ps1": {
    "sha": "72f2a9d9ff116a1b9b68e8405dd8190a59316c4ea89265a48501094fc51fc282",
    "tam": 4509
-  },
-  "herramientas/prueba-actualizacion.txt": {
-   "sha": "6ba6e7475e0ff899facad2b285541c71293519873e335232382595f19147629b",
-   "tam": 84
   },
   "herramientas/servidor.ps1": {
    "sha": "d0bc11723710742b55fbdfd804e46687aa64f42aec2c98fc5b93871bcdadcab4",
