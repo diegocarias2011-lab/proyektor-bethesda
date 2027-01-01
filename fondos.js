@@ -1,0 +1,7 @@
+// Generado automaticamente por 'Abrir Proyektor.bat'. No hace falta editarlo.
+window.PROYEKTOR_FONDOS = {
+ "Biblias": [["12-122416_open-bible-as-we-think-about-our-goals.jpg","i"], ["1496127117_0_261_5000_3074_1920x0_80_0_0_6dda5819e2ec61c9443be3a04cfd7d90.jpg","i"], ["16417-carolyn-v-unsplash.jpg","i"], ["24.webp","i"], ["4654.jpg","i"], ["739c0f104d9abad498198b8ee72b8bdc.jpg","i"], ["bi.webp","i"], ["bibl.jpg","i"], ["bible.jpg","i"], ["Biblia-5b22df220e23d90036f7b3a2.jpg","i"], ["biblia-mas-lapiz-1024x683.jpeg","i"], ["biblia.jpg","i"], ["bilbia.webp","i"], ["descargar-la-biblia.jpg","i"], ["DSC001131.JPG","i"], ["fantastic-bible-wallpaper-2.jpg","i"], ["GettyImages-846190258.jpg","i"], ["Guerra-de-Biblias-2-1.jpg","i"], ["holy-2598222_1920.jpg","i"], ["i.webp","i"], ["maxresdefault_706.jpg","i"], ["maxresdefault_live.jpg","i"], ["mejores-frases-de-la-biblia.jpg","i"], ["qrwqer.webp","i"], ["scale_1200.webp","i"], ["Scripture.jpg","i"], ["shareimg.jpg","i"], ["WKEzqo.jpg","i"]],
+ "Colores": [["000001.jpg","i"], ["0000010.jpg","i"], ["0000011.jpg","i"], ["0000012.jpg","i"], ["0000013.jpg","i"], ["0000014.jpg","i"], ["0000015.jpg","i"], ["000002.jpg","i"], ["000003.jpg","i"], ["000005.jpg","i"], ["000006.jpg","i"], ["000008.jpg","i"], ["000009.jpg","i"]],
+ "Favoritos": [],
+ "Videos": [["AmazonSwamp   FREE Video Background Loops HD 1080p.webm","v"], ["Particle_Wave_4K_Motion_Background_Loop.mp4","v"]]
+};

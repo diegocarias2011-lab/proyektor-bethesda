@@ -1,0 +1,616 @@
+{
+ "numero": 1,
+ "version": "2027.01.01-1",
+ "fecha": "2027-01-01T07:41:50.557Z",
+ "notas": "Primera versión con actualizaciones automáticas.",
+ "archivos": {
+  "Abrir Proyektor (Mac).command": {
+   "sha": "5f85c1ff5bd49ea13cebdbb933ba7bcb6c2adc0111b040822222d95d4b837278",
+   "tam": 153
+  },
+  "Abrir Proyektor.bat": {
+   "sha": "6797f5456d5fb8e42cf027266950348461466f24563988b96bc3447221504dcf",
+   "tam": 659
+  },
+  "Instalar Proyektor.bat": {
+   "sha": "bd4ed8905910fa18de2082b4c4dccbd0b3b16e44d395b492307284bd12cf0ccd",
+   "tam": 311
+  },
+  "LEEME.md": {
+   "sha": "987b54ed376a79044d9a96fdd94edcd524090464f29dbe92c51bf996a8987a3b",
+   "tam": 9196
+  },
+  "README.md": {
+   "sha": "338d40280ac613334519be87c9afa0324617801c19ba00519c4636c89fc53914",
+   "tam": 583
+  },
+  "assets/animate.css": {
+   "sha": "0add8fcb5a583b1c16238fbe9d0de17c6272726b42be17fdcd9b4686ef5287d1",
+   "tam": 16952
+  },
+  "assets/arrastra.gif": {
+   "sha": "f4095c3d02e48d1ab9d20a61731db530933dd9ee0cd15bc45f794b1893fe67fa",
+   "tam": 1470
+  },
+  "assets/base.jpg": {
+   "sha": "aaf270ca42a27f65d68505bf04cf49e8e47c5d5444a021cb1417c5f21854190d",
+   "tam": 1582
+  },
+  "assets/biblia.png": {
+   "sha": "216fdbdf1270f9ac9c319ce81f32a5dd09b91decec2a966d34a2945b445b4fed",
+   "tam": 59326
+  },
+  "assets/bibliaicon.png": {
+   "sha": "f44459bbe6418d2037b60aafb4a973a8157221264fb27ac24fd4139547fce455",
+   "tam": 357
+  },
+  "assets/black-dark.css": {
+   "sha": "115392c1c994457dd051c3ab836895f7cc73cb8b936d85a63352e1d2c581f91e",
+   "tam": 2875
+  },
+  "assets/cancionero.png": {
+   "sha": "10d7952177b1b65d7ce3ccfd1abf47aebbe7029e9db7e093111cf6ae2fadb88d",
+   "tam": 439
+  },
+  "assets/carrusel.png": {
+   "sha": "3068e44932ec8b9c4f0974f0af7e6615b9043bd56c74b414b391285ddcad843c",
+   "tam": 3562
+  },
+  "assets/descargar.png": {
+   "sha": "abe978c117166cb9e84d24b338f16097cbf23e629b1d5a62f0eb4c6dd4b8390e",
+   "tam": 3004
+  },
+  "assets/diricon.png": {
+   "sha": "0ed88b5ee9d3dbd90e9a8184ec60bb45b971116d90bd273fceb44703fe16f046",
+   "tam": 316
+  },
+  "assets/diricona.png": {
+   "sha": "670b7b5592fb25d64a2be79e2dac997c640fd786439a88eb655d6d20d539f67b",
+   "tam": 1159
+  },
+  "assets/email.png": {
+   "sha": "96ee0224cb86940447f87d77d3b743a665b7a208caf6fba31f31c5e61896e53c",
+   "tam": 831
+  },
+  "assets/engine.js": {
+   "sha": "b751ed4773fb9637cddcd95de18d29404b9ec211e49654e5a8b6111c8841e069",
+   "tam": 564157
+  },
+  "assets/fav.png": {
+   "sha": "de09c6167699f9a89811d234a7206e8a4e89e1c5c571561ec408ec967ec48281",
+   "tam": 3811
+  },
+  "assets/firma.png": {
+   "sha": "68b4ce2085f494bd33f2a8707f5c120bf2f6a057ec927b994f01d532b917c91b",
+   "tam": 5371
+  },
+  "assets/flecha.gif": {
+   "sha": "8d9f5aa36f9f370cecce02bb07d117f990c03c25cfc2f058b25e3a9602ccdf4e",
+   "tam": 119
+  },
+  "assets/fuente.png": {
+   "sha": "d3e45c28886c1f71ee7f4fef426fdde61c30ab42ba0b6e967f3dd7cb01ea652c",
+   "tam": 899
+  },
+  "assets/htmlicon.png": {
+   "sha": "4648f4913ef50cd02e625fc8b1b3463b33046a1aa31c50a98bc423f0aeacf7b8",
+   "tam": 1192
+  },
+  "assets/info.png": {
+   "sha": "b55dd9946438b54ae43ec2732af383b237d78eebaacf3ddccd6fcc24f9c9afeb",
+   "tam": 419
+  },
+  "assets/letras.gif": {
+   "sha": "2c415737ffba6d0ac386ec1881dd504247991283bfaa92d37c005d3023311369",
+   "tam": 1241
+  },
+  "assets/linux.jpg": {
+   "sha": "7c56031fae22e5de00bebee64d553696655c2ef104d6e21dba76ef74983748b8",
+   "tam": 1436
+  },
+  "assets/loading.gif": {
+   "sha": "e44c2dced1d3fa6bd0e002b161ab0f0d846ae736fbb721f94f63c6a0b8f4b20b",
+   "tam": 3035
+  },
+  "assets/logo-iglesia.png": {
+   "sha": "03afa14933861e6377840295e35d964342f2e9ac6c3c5ab6db950839dc0a2411",
+   "tam": 354529
+  },
+  "assets/logo.png": {
+   "sha": "f240549d43d932bb4a973e713b4fb99aca90f7fa0fdafdfd9ce11b346b407337",
+   "tam": 3459
+  },
+  "assets/lupa.png": {
+   "sha": "8f31b1a80e81afa5744c36a7ec581e33eba6e3654fec755b17fd8bf801d26ada",
+   "tam": 530
+  },
+  "assets/macosx.jpg": {
+   "sha": "3b22d0d238253b387782f0cc8d46795325a9ef89040033d887be6cb4b798d0a2",
+   "tam": 939
+  },
+  "assets/matei.woff": {
+   "sha": "53e47f0803e3983ae0b26db5f39e87c0bfd327981749c02c9e2f955341e34d7b",
+   "tam": 103852
+  },
+  "assets/material.css": {
+   "sha": "e50413b853babdf4142349c12697694fee822769596848ce5cbfb6746ae583b5",
+   "tam": 118613
+  },
+  "assets/motor.js": {
+   "sha": "08b62938df60d09306343ba0eab632963f795b98e9e3c4cb321b400b0dbc090e",
+   "tam": 119549
+  },
+  "assets/notas.png": {
+   "sha": "a5f3aea2b8864794327a51b87a88dddc202fa27019502758bc3fcd3e2b7ee1cb",
+   "tam": 314
+  },
+  "assets/paginaweb.jpg": {
+   "sha": "4b75d4f55fbc4ffbfb37fbbceb43ab7fd2df793f47de86e6ef2127827197d3bb",
+   "tam": 5853
+  },
+  "assets/paisaje.png": {
+   "sha": "5df79f9f135ca43f7a96ac90dfc36a84c3e145ff69f0e2514b6e4290e7cf3787",
+   "tam": 616
+  },
+  "assets/pdficon.png": {
+   "sha": "07e5f9f5754f7d85db5d38f9bede7c01a780388031e7f5f3bfed2e0aa41d8f03",
+   "tam": 6762
+  },
+  "assets/pexels.png": {
+   "sha": "7ba6718919ace8ed9815efd26f17bd8a19512ad599a08707c7b7c35e66a5b01e",
+   "tam": 2828
+  },
+  "assets/player.png": {
+   "sha": "750bf8054140642252a967aba3e67bc7e1a7c12c145d7b18489e036915fe8cbf",
+   "tam": 694
+  },
+  "assets/presentacion.jpg": {
+   "sha": "2bb05f824dcf3c19d122ed939c5f52d285f16cee366d776c5c18a485018167a1",
+   "tam": 62445
+  },
+  "assets/presentacion.png": {
+   "sha": "2bb05f824dcf3c19d122ed939c5f52d285f16cee366d776c5c18a485018167a1",
+   "tam": 62445
+  },
+  "assets/proyektor.ico": {
+   "sha": "4230e69fdaaf672c9e9e4abd43bb3b8bbd8e0bbf2524875c9f5521cb7348b7a6",
+   "tam": 182725
+  },
+  "assets/qr.png": {
+   "sha": "6edd046ff5d964bf3a54f875b4b27f94082eca3401b74e88529fafcb507ac2c4",
+   "tam": 1118
+  },
+  "assets/sinimagen.jpg": {
+   "sha": "957ed9b9a4c1fd1301645a7c2a7ea78d037d6a0fb81247d324440ef3c5df90f4",
+   "tam": 2780
+  },
+  "assets/sponsor.png": {
+   "sha": "7bb11a97dc6fd4da5e52b0e229a71d3bd782b06c0d90460fda74d4bfb8c1f6cb",
+   "tam": 198
+  },
+  "assets/teclado.png": {
+   "sha": "c33517ef55f05719450929dd7ed3551518974cdb8e25d5247dff63483bb19780",
+   "tam": 198
+  },
+  "assets/telegram.png": {
+   "sha": "57c2f7ff4801afcc39cc2b7d3cacfc4077350d1babdbf7c39b860d06b1fe8c63",
+   "tam": 854
+  },
+  "assets/unspl.png": {
+   "sha": "76659ea4803b7b424d16e5793c39250a8416cab47c4cab4fad3c4da5a4f9004e",
+   "tam": 2577
+  },
+  "assets/update.png": {
+   "sha": "1d54f21276135866d301f299b6d464b925e6123a8b8bfaed9890b4051ab24972",
+   "tam": 369
+  },
+  "assets/video.png": {
+   "sha": "01048b1d28cbd45fbbf0e463f4ffc798f94b5b9c31cff300ae66ecb3721b905c",
+   "tam": 481
+  },
+  "assets/what.png": {
+   "sha": "c9239c8e0be8a7470cdfd52d5ee67edb71a4afccc2842b02d68b1ca2ea5e2dda",
+   "tam": 1088
+  },
+  "assets/win.jpg": {
+   "sha": "0dd1a400a1534528d4351d8088adc0dd64cd5f41bb0eb524415a23f03e53d3b9",
+   "tam": 1381
+  },
+  "assets/yout.png": {
+   "sha": "fa6d36ec3c533848bba7e8d742fb6c026e684f94103f289ae775a2c8330b5864",
+   "tam": 5287
+  },
+  "biblias/BTX.js": {
+   "sha": "25152d45bacce2bc79de085b740317836cccd44f38ea435ca2b1b47ca4d39cb1",
+   "tam": 4208380
+  },
+  "biblias/DHH.js": {
+   "sha": "7f3108a8ea749183c3e4913651518ce187ed96de212cbc823bde05332d4f2578",
+   "tam": 4337389
+  },
+  "biblias/FLS.js": {
+   "sha": "c658e50f705c8d8aa0aad9973ee5c51cdeff90c683c0e62256fd33db7a8f308f",
+   "tam": 4490701
+  },
+  "biblias/HCB.js": {
+   "sha": "f4d063474612166e49c7538041f0507aa9f0a685db22d66d82e80134c4ebc110",
+   "tam": 4628809
+  },
+  "biblias/KJV.js": {
+   "sha": "e4c0615e4bb4ee2798bbc94dcca3b6d54afa207bf4afbe3cc044d590e9cbe082",
+   "tam": 4420899
+  },
+  "biblias/LBLA.js": {
+   "sha": "f85f52cc5847f2e86ff2fa1394a35059db0dfec330e5c90a112ac8c5cf628b6a",
+   "tam": 4300096
+  },
+  "biblias/NTV.js": {
+   "sha": "d2d05ae99130d6ae7f4019f8065d01dd64f1e0a890bacf511d643f461d6772b5",
+   "tam": 4650204
+  },
+  "biblias/NVI.js": {
+   "sha": "5dccf320f98ca38c01f9b6b1d10857f1df7569af5e2225bad944bc797ca61a4a",
+   "tam": 4313115
+  },
+  "biblias/OSO.js": {
+   "sha": "99cf4cda4feb1ffa5e841eab4c5a2b7eef61018f3d721979f41fe2db284096f7",
+   "tam": 4237245
+  },
+  "biblias/PDT.js": {
+   "sha": "f54f848e91f80e6dd8a504501eb4ada16dd4392be81e974f49c3c93da6669ad8",
+   "tam": 4467968
+  },
+  "biblias/RV1909.js": {
+   "sha": "75e7b9d249323c56c5fc68e733e6dc2e809d40b9e7ad3f30e126d4fd20edebd3",
+   "tam": 4203396
+  },
+  "biblias/RV1960.js": {
+   "sha": "10adc54de245634c544108b83112e95f97b0ab03c9572e399c373eadb63641fd",
+   "tam": 4206691
+  },
+  "biblias/RV1995.js": {
+   "sha": "2e8f1f900068d5ebf9f4c7dcb1bb7ad694d22d5812f9de8d89c0779486b94874",
+   "tam": 4230008
+  },
+  "biblias/RVA2015.js": {
+   "sha": "ce8010db30eab52ac558688623985f0a818e7c6524cf5aad867c66d8851cb719",
+   "tam": 4346112
+  },
+  "biblias/RVC2011.js": {
+   "sha": "0dcfe87f6bb5b120486c5e93e6bf1f843bda59f51115f71f53d5ed03eb59fe81",
+   "tam": 4380588
+  },
+  "biblias/RVG.js": {
+   "sha": "037b058b2547cb16f5c55fe0eee2bab2d7d7397c1919c6e23ea039030680a2e6",
+   "tam": 4226520
+  },
+  "biblias/RVP2008.js": {
+   "sha": "875400655915e7da67e8579a4211429ed1f2da717f4c4d4ec583087d1b436bca",
+   "tam": 4225816
+  },
+  "biblias/RoCo.js": {
+   "sha": "d51fd74a0adf29d14e5976e151897c95509fb215accdeac186c2aa368b026d0c",
+   "tam": 4528748
+  },
+  "biblias/TLA.js": {
+   "sha": "0908bb5fa563345c254af2c7d0594e608bbac17f45c294ff1665a42017ff3ea5",
+   "tam": 4228126
+  },
+  "cancioneros/Canciones.js": {
+   "sha": "77a29914ae54edb087abf10de7d3e3a6f57ea1b77ecf8441aeeb5c17e396143d",
+   "tam": 385495
+  },
+  "cancioneros/Corario IPUC castilla.js": {
+   "sha": "b99f8b9111e6efcb047b2d46761586e2d08deee19c4fe551514c721008553f09",
+   "tam": 106744
+  },
+  "cancioneros/Himnario Adventista Nuevo.js": {
+   "sha": "cf1351882479ee795887af5360e052fc80b467d456b2cc46373ff6e7db1fa6d5",
+   "tam": 471154
+  },
+  "cancioneros/Himnario Bautista.js": {
+   "sha": "07b29849d828f48536623983b8ce8afa86f8f86dbe267c32877de6bf43e6656b",
+   "tam": 339771
+  },
+  "cancioneros/Himnario Lluvias de Bendicion.js": {
+   "sha": "fa911df1b5a749c8b8e95646fe7f8c150c6fcf6eea9b4af5a647427fd8d1220e",
+   "tam": 120331
+  },
+  "cancioneros/Himnario de Suprema Alabanza a Jesus.js": {
+   "sha": "979a2f8efb0ad159832cd0a03d3ca3ec139eb7b920c6001d0b8d8f9479661575",
+   "tam": 267609
+  },
+  "cancioneros/Himnos de Gloria y Triunfo.js": {
+   "sha": "7b028af243d81e8fa5bb34e4ad28a010bba0788ff18e3116b6c69c411071aafe",
+   "tam": 75421
+  },
+  "cancioneros/Infantiles.js": {
+   "sha": "28e8e22b8e3edc2051268326fb1d92cb5882e8bfc3fab141b44c45d3e004b335",
+   "tam": 34520
+  },
+  "cancioneros/Internet.js": {
+   "sha": "377305e0f28258c0e1310bc793529bb7841e604fdb21ca51e30aca3453a711f7",
+   "tam": 657930
+  },
+  "cancioneros/Manantial de Inspiracion.js": {
+   "sha": "8a3d1611739b39ae1e9b973fdf4d32ff8ee807b96bde613e99ba7db8e14cde97",
+   "tam": 196338
+  },
+  "carrusel.html": {
+   "sha": "258eabc015c3ecdd206da1d3bc470b64e2e1cce7933eb2ceeb7ad02669d79332",
+   "tam": 57295
+  },
+  "css/font/atami/Atami-Bold.otf": {
+   "sha": "1b9070fe2e9c63702ef1fef47473c54be0d89f995ab6c01379dfdd4990f6b77c",
+   "tam": 21156
+  },
+  "css/font/atami/Atami-Regular.otf": {
+   "sha": "3e483455835e4adc6260eb084ea7a9aff807f548bb868ca4f7c8b903c063fb6f",
+   "tam": 19948
+  },
+  "css/font/atami/atami.css": {
+   "sha": "6953199d10b7a62af028083f02fe86f9af57ba0a4e533acf0740ac7e190afbba",
+   "tam": 678
+  },
+  "css/font/atami.css": {
+   "sha": "8a84bfd481399b88a48580c60707d43df5f20f7202c09827630c50df02c05526",
+   "tam": 690
+  },
+  "css/font/dosis/Dosis-Bold.woff2": {
+   "sha": "2a21512f04de4417cfadd85dcdb5b92becae5346bbf715dd1d08a36339efdbb6",
+   "tam": 26564
+  },
+  "css/font/dosis/Dosis-Light.woff2": {
+   "sha": "faa3fe03e33dd8d747203ceef40637f86473352b0f55e9c71b88c43c7a6b7fb5",
+   "tam": 26136
+  },
+  "css/font/dosis/Dosis-Regular.woff2": {
+   "sha": "d65dd9c317b4b50512ca66c104f37e8e30d182ebf5cc8546c7093496dd9ebcfa",
+   "tam": 26296
+  },
+  "css/font/dosis/dosis.css": {
+   "sha": "48fe6a621d36f0cf02a58e1febe750c02451954c1551eb1f370546a0a786089d",
+   "tam": 1071
+  },
+  "css/font/dosis.css": {
+   "sha": "558d9549959ee957480a444a0e1fb3b209c6f23003798da46db134f75f07f90c",
+   "tam": 1089
+  },
+  "css/font/kaushanscript/KaushanScript-Regular.otf": {
+   "sha": "c007ebe4c813374ed02da003394b73b39fa709ff5891c5613733c96be595ba28",
+   "tam": 89168
+  },
+  "css/font/kaushanscript/kaushanscript.css": {
+   "sha": "6edaceafb6ddafb45b84f4e51a564f9a154e53d71cf7e33751340e73aa4f8c49",
+   "tam": 190
+  },
+  "css/font/kaushanscript.css": {
+   "sha": "ac1f875b03ac0b73d3e3074861afab3d66cd20da8df05c7f8b858c1c5ea77dd2",
+   "tam": 204
+  },
+  "css/font/lato/Lato-Regular.woff2": {
+   "sha": "1670565574aab8aa0a287a4cd8f49cf0d8b0959ebe344f90ca8af696ede9c23b",
+   "tam": 23316
+  },
+  "css/font/lato/lato-bold.woff2": {
+   "sha": "ead13ccfbdea5462c3af37aa6ae04e64ed65a31c33f76e46da5e86ec85c52064",
+   "tam": 22820
+  },
+  "css/font/lato/lato-light.woff2": {
+   "sha": "9e42e92231a8198158ff0296ba69f0495069daaad816faed54cd356247ca451b",
+   "tam": 23208
+  },
+  "css/font/lato/lato.css": {
+   "sha": "03cc3403c71a00858f45677e9037081669cd968ed9252e062891d8849689a367",
+   "tam": 1052
+  },
+  "css/font/lato.css": {
+   "sha": "7b539d36e8fd4f5e8483f709a4b91636b98315143f9cd2c4aa9dad2895f3c9f4",
+   "tam": 1067
+  },
+  "css/font/oregano/Oregano-Regular.woff2": {
+   "sha": "d9015447c5b7d4173f86e2b7eee779dc5db07a31212fc6618571be159a3093f0",
+   "tam": 29344
+  },
+  "css/font/oregano/oregano.css": {
+   "sha": "5dffd14c7dfa5852c757c1e9ab2e9d073fee752186222c771f098c95e8e441be",
+   "tam": 697
+  },
+  "css/font/oregano.css": {
+   "sha": "9888c9bade27ae041b0a0f5b3c81bb31f0a572c7b58fca0de896f7c8b9650ce8",
+   "tam": 713
+  },
+  "css/font/quicksand/Quicksand-Bold.woff2": {
+   "sha": "3ac1212ccb1a132e5a134ffcc00a11cab2a36f687c62548d0c9c65f7b5535957",
+   "tam": 18968
+  },
+  "css/font/quicksand/Quicksand-Light.woff2": {
+   "sha": "c82079a95890ff993a9cdbc30fc6c0175d26aef298b820243d0a5910160a06b6",
+   "tam": 19008
+  },
+  "css/font/quicksand/Quicksand-Regular.woff2": {
+   "sha": "067e74fbff616dcff01c85a93fc7bc37342af6ae4d8ba42c7a23617559324972",
+   "tam": 19476
+  },
+  "css/font/quicksand/quicksand.css": {
+   "sha": "4eac807ddf1542e9ddbf67a91cb3bfe68550adbc29276626754507b9e4f56473",
+   "tam": 1121
+  },
+  "css/font/quicksand.css": {
+   "sha": "11e7470852d11d390f723c66b1a4ffc37bd7600ac40d5a199f50c5a4b03e0def",
+   "tam": 1151
+  },
+  "css/font/raleway/Raleway-Bold.ttf": {
+   "sha": "33873225d1aa99f6dcacf5af464ea4f96ddb16e4db1c71afdee4c0dab1c7c4a2",
+   "tam": 163276
+  },
+  "css/font/raleway/Raleway-Regular.ttf": {
+   "sha": "f6eaeb48224229bf83b2b8972647947f137fb4ae1f87dd0af54d68356d2bb678",
+   "tam": 163388
+  },
+  "css/font/raleway/raleway.css": {
+   "sha": "e08d82f7638bbe6272213b797caaec8947e2a85f38ba601e70ad9ffdac6b0ded",
+   "tam": 694
+  },
+  "css/font/raleway.css": {
+   "sha": "2cfd2bf0f22231e2c3e65dae39fd9542d1985fe1d1d61cacffbb2a2fb16fff0f",
+   "tam": 710
+  },
+  "css/font/roboto/Roboto-Bold.eot": {
+   "sha": "a3b930ee1bb8486ec676de86090846270141ab6295c2549d3cbea1fce99dcb97",
+   "tam": 26653
+  },
+  "css/font/roboto/Roboto-Bold.ttf": {
+   "sha": "ae43952991ac4223a1083660f7211f18c1d62d3d2186076950e771e2414aae89",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Bold.woff": {
+   "sha": "8324d4d37c44ffa855398c942c2037123cbf448a3df507fbba22870e5367b347",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Bold.woff2": {
+   "sha": "8b84b2abc336ee61f48a28a697b6ace2333ea5f1868aa15d5aeb2c7beac6d716",
+   "tam": 49976
+  },
+  "css/font/roboto/Roboto-Light.eot": {
+   "sha": "4f1161658366889927da4bc5fd21b3c28db1571425725002aa03d81c170c05a0",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Light.ttf": {
+   "sha": "ce2780793433405e87127eebd3230b5853e4da0ee80678b712bea4f9bfa9dcd3",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Light.woff": {
+   "sha": "ee62df4df8d4f787ed31ec9a048e5a6caecfe76dab076e48819187ba6f72a1b7",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Light.woff2": {
+   "sha": "94a0ac8d73bb60a9cbe27a4fa36669104f6ffa37c8ff2df29313a6c0d3b64a75",
+   "tam": 49380
+  },
+  "css/font/roboto/Roboto-Medium.eot": {
+   "sha": "b2b5f0be0be783f53edf0bb318f0ef761334076bdff33c346d4debbb5c4647c3",
+   "tam": 26653
+  },
+  "css/font/roboto/Roboto-Medium.ttf": {
+   "sha": "bd6dc3d3377b7337be7cc27b73453e3f416b6f90739d32015f6e3391c2593d53",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Medium.woff": {
+   "sha": "f5c8f0963994dbc883e154a14723ee3376f73ed9346695ca7dcd825929141e6f",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Medium.woff2": {
+   "sha": "5a8c1e7681318caa29e9f44e8a6e271f6a4067a2703e9916dfd4fe9099241db7",
+   "tam": 15552
+  },
+  "css/font/roboto/Roboto-Regular.eot": {
+   "sha": "9ca4791cf1f51e0cf8017b94327fd7b0c918cd612d7ead9ab090931060099eab",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Regular.ttf": {
+   "sha": "41da736b176ba1a6c98f951e66fa28725eeb4f8a5da4bdad518de303763c44ac",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Regular.woff": {
+   "sha": "66055cfa688bd86a983e57defae07a83d02d7411a16b3a6b6d3cb99f11e6d8db",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Regular.woff2": {
+   "sha": "b5c9c23bd12593523a46d79dd0aee80e3226bbde4c9ac05fc30a95e2c1510de0",
+   "tam": 49236
+  },
+  "css/font/roboto/Roboto-Thin.eot": {
+   "sha": "2223320bf40772a7b7aa077690d60440e0852dc2fa9bce340e18832f4bb33eeb",
+   "tam": 26654
+  },
+  "css/font/roboto/Roboto-Thin.ttf": {
+   "sha": "b9ad5fda87de073f3d7e2820ad42b2b4be80d3d879d20ceaa9f55e44597475c5",
+   "tam": 26653
+  },
+  "css/font/roboto/Roboto-Thin.woff": {
+   "sha": "33e1266da889f26acc55935f9561baaf28600a791fd6a0d987cf7ca27bad639b",
+   "tam": 26654
+  },
+  "css/font/roboto/roboto.css": {
+   "sha": "f1371890d68af9a80c8ce6166f716a5b453f66807826b34048a2cbe0c5990e8b",
+   "tam": 1085
+  },
+  "css/font/roboto.css": {
+   "sha": "83f7aca7fe28c0f589281d1b1e9b02e68344c9b97276d4967f56860d11674438",
+   "tam": 1106
+  },
+  "css/font/tangerine/Tangerine-Bold.woff2": {
+   "sha": "fa3c648a9597471aa298b906c29c59fb73f2e1da4ae292f37953b9887cb7e1a7",
+   "tam": 24632
+  },
+  "css/font/tangerine/Tangerine-Regular.woff2": {
+   "sha": "0be65cf00e013a82768aa50ba6e38fdb9a36c59bc4a26b2a84fd27f3c995fb89",
+   "tam": 23068
+  },
+  "css/font/tangerine/tangerine.css": {
+   "sha": "1d2b618004695b187146342100f4e759d26b82bc39385ae6fe8544ae0e48886a",
+   "tam": 748
+  },
+  "css/font/tangerine.css": {
+   "sha": "ed302368e58fdd8c356b7e987f7cf57b927e879c814bc49b96a5473104eb4fa3",
+   "tam": 768
+  },
+  "css.css": {
+   "sha": "9c0d6534edfc9dc9575b967724e3e94c121086301eb56cebf6470e90fa64f481",
+   "tam": 157897
+  },
+  "datos.js": {
+   "sha": "15aff8d768e40009951891054c25691e5511a1c8205b11a6026ee7e9276af165",
+   "tam": 4339
+  },
+  "herramientas/abrir-app.ps1": {
+   "sha": "84d617956cc5de1f50ad8a4588cbeebccc5bbcf88f5fa6d16154175ffbca21d8",
+   "tam": 2026
+  },
+  "herramientas/abrir-app.vbs": {
+   "sha": "7318e2d1a51a8da4d50b9b79ca20992e4bce8295862a386008cab6784e757480",
+   "tam": 355
+  },
+  "herramientas/actualizar-fondos.ps1": {
+   "sha": "327047b85443619a28ce0ae9e0e22ee24cf203338f49d5cca7b29f2079fa9f62",
+   "tam": 1637
+  },
+  "herramientas/actualizar-fondos.sh": {
+   "sha": "9a85cdb4785aafe613770c0ab5dfb1198543c7047624cbbd1774d2550620022f",
+   "tam": 1010
+  },
+  "herramientas/actualizar.ps1": {
+   "sha": "b51503205b069b5eeddfd620736eff9b91526f02220a7eb6a9449f2bdb05318e",
+   "tam": 11485
+  },
+  "herramientas/aviso.ps1": {
+   "sha": "c293fdf6c1234ceda59461a4552024136dd682739c50384c0f392ca805e07e25",
+   "tam": 1314
+  },
+  "herramientas/generar-version.js": {
+   "sha": "92e0d986cbf63242859a0ec0367dc95c908cae92a5feddb4cafa06ee6fc09520",
+   "tam": 2397
+  },
+  "herramientas/instalar.ps1": {
+   "sha": "f57f90f379fa4681a7ccc90a49ac99315d85cd3882e4a60a0c73768f032deb99",
+   "tam": 4403
+  },
+  "herramientas/servidor.ps1": {
+   "sha": "d0bc11723710742b55fbdfd804e46687aa64f42aec2c98fc5b93871bcdadcab4",
+   "tam": 10924
+  },
+  "index.html": {
+   "sha": "e81d7a81bbf86e57bc8c36495c9d8ed9a2a31c772b4633c0737294dc9879da2b",
+   "tam": 27348
+  },
+  "local-despues.js": {
+   "sha": "742456ed4d06f2536fafc97b396026ea17b0afaa1e8f27eb25c15cc365ef8a74",
+   "tam": 25081
+  },
+  "local.js": {
+   "sha": "de8b3fb481e374ae7809c4224c367c174a2f8f18a76a792367fad5f3dea01f33",
+   "tam": 17499
+  }
+ }
+}

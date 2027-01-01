@@ -1,0 +1,7 @@
+# Fotos y videos propios de cada computadora (no se suben)
+fondos/Favoritos/*
+!fondos/Favoritos/.gitkeep
+# Basura de sistemas
+.DS_Store
+Thumbs.db
+desktop.ini
